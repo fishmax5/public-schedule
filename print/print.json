@@ -1,25 +1,11 @@
 {
- "builtAt": "2026-12-15T20:32:31.384Z",
+ "builtAt": "2026-12-15T20:32:54.617Z",
  "today": "2026-12-15",
  "months": [
   {
    "month": "2026-12",
    "label": "December 2026",
    "sites": {
-    "Narberth": {
-     "full": "monthly-narberth-2026-12.svg",
-     "fullOverlay": "monthly-narberth-2026-12-overlay.svg",
-     "compact": "monthly-narberth-2026-12-compact.svg",
-     "compactOverlay": "monthly-narberth-2026-12-compact-overlay.svg",
-     "phone": [
-      "phone-narberth-2026-12-01.svg",
-      "phone-narberth-2026-12-02.svg",
-      "phone-narberth-2026-12-03.svg",
-      "phone-narberth-2026-12-04.svg",
-      "phone-narberth-2026-12-05.svg",
-      "phone-narberth-2026-12-06.svg"
-     ]
-    },
     "Ashbridge": {
      "full": "monthly-ashbridge-2026-12.svg",
      "fullOverlay": "monthly-ashbridge-2026-12-overlay.svg",
@@ -44,7 +30,8 @@
       "phone-ashbridge-2026-12-16.svg",
       "phone-ashbridge-2026-12-17.svg",
       "phone-ashbridge-2026-12-18.svg",
-      "phone-ashbridge-2026-12-19.svg"
+      "phone-ashbridge-2026-12-19.svg",
+      "phone-ashbridge-2026-12-20.svg"
      ]
     }
    }
@@ -53,20 +40,6 @@
    "month": "2027-01",
    "label": "January 2027",
    "sites": {
-    "Narberth": {
-     "full": "monthly-narberth-2027-01.svg",
-     "fullOverlay": "monthly-narberth-2027-01-overlay.svg",
-     "compact": "monthly-narberth-2027-01-compact.svg",
-     "compactOverlay": "monthly-narberth-2027-01-compact-overlay.svg",
-     "phone": [
-      "phone-narberth-2027-01-01.svg",
-      "phone-narberth-2027-01-02.svg",
-      "phone-narberth-2027-01-03.svg",
-      "phone-narberth-2027-01-04.svg",
-      "phone-narberth-2027-01-05.svg",
-      "phone-narberth-2027-01-06.svg"
-     ]
-    },
     "Ashbridge": {
      "full": "monthly-ashbridge-2027-01.svg",
      "fullOverlay": "monthly-ashbridge-2027-01-overlay.svg",
@@ -130,54 +103,6 @@
  ],
  "closures": [
   {
-   "day": "2026-12-24",
-   "site": "Narberth",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-25",
-   "site": "Narberth",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-28",
-   "site": "Narberth",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-29",
-   "site": "Narberth",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-30",
-   "site": "Narberth",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-31",
-   "site": "Narberth",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2027-01-01",
-   "site": "Narberth",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2027-01-18",
-   "site": "Narberth",
-   "text": "Center Closed For MLK Day",
-   "source": "calendar"
-  },
-  {
    "day": "2026-12-09",
    "site": "Ashbridge",
    "text": "Center Closed – Parking Lot Inaccessible for Maintenance",
@@ -234,12 +159,6 @@
  ],
  "held": [],
  "checks": [
-  {
-   "day": "2026-12-16",
-   "site": "Narberth",
-   "title": "Health Zoom with Marisa  - topic tba",
-   "why": "title still has a placeholder"
-  },
   {
    "day": "2026-12-18",
    "site": "Ashbridge",
@@ -300,7 +219,7 @@
    "day": "2026-12-17",
    "site": "Ashbridge",
    "layout": "compact",
-   "why": "6 programs do not fit even at 7.5px; the last lines are cut off"
+   "why": "7 programs do not fit even at 7.5px; the last lines are cut off"
   },
   {
    "day": "2027-01-11",
@@ -352,16 +271,6 @@
   }
  ],
  "links": {
-  "Narberth": {
-   "thisMonth": {
-    "file": "monthly-narberth-this-month.svg",
-    "label": "December 2026"
-   },
-   "nextMonth": {
-    "file": "monthly-narberth-next-month.svg",
-    "label": "January 2027"
-   }
-  },
   "Ashbridge": {
    "thisMonth": {
     "file": "monthly-ashbridge-this-month.svg",
@@ -371,9 +280,19 @@
     "file": "monthly-ashbridge-next-month.svg",
     "label": "January 2027"
    }
+  },
+  "Narberth": {
+   "thisMonth": {
+    "file": "monthly-narberth-this-month.svg",
+    "label": "December 2026 (shared with Ashbridge)"
+   },
+   "nextMonth": {
+    "file": "monthly-narberth-next-month.svg",
+    "label": "January 2027 (shared with Ashbridge)"
+   }
   }
  },
- "single": "",
+ "single": "Ashbridge",
  "backgrounds": {
   "monthly": "monthly-{site}.png",
   "weekly": "",
