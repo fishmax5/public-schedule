@@ -1,0 +1,382 @@
+{
+ "builtAt": "2026-12-15T20:32:31.384Z",
+ "today": "2026-12-15",
+ "months": [
+  {
+   "month": "2026-12",
+   "label": "December 2026",
+   "sites": {
+    "Narberth": {
+     "full": "monthly-narberth-2026-12.svg",
+     "fullOverlay": "monthly-narberth-2026-12-overlay.svg",
+     "compact": "monthly-narberth-2026-12-compact.svg",
+     "compactOverlay": "monthly-narberth-2026-12-compact-overlay.svg",
+     "phone": [
+      "phone-narberth-2026-12-01.svg",
+      "phone-narberth-2026-12-02.svg",
+      "phone-narberth-2026-12-03.svg",
+      "phone-narberth-2026-12-04.svg",
+      "phone-narberth-2026-12-05.svg",
+      "phone-narberth-2026-12-06.svg"
+     ]
+    },
+    "Ashbridge": {
+     "full": "monthly-ashbridge-2026-12.svg",
+     "fullOverlay": "monthly-ashbridge-2026-12-overlay.svg",
+     "compact": "monthly-ashbridge-2026-12-compact.svg",
+     "compactOverlay": "monthly-ashbridge-2026-12-compact-overlay.svg",
+     "phone": [
+      "phone-ashbridge-2026-12-01.svg",
+      "phone-ashbridge-2026-12-02.svg",
+      "phone-ashbridge-2026-12-03.svg",
+      "phone-ashbridge-2026-12-04.svg",
+      "phone-ashbridge-2026-12-05.svg",
+      "phone-ashbridge-2026-12-06.svg",
+      "phone-ashbridge-2026-12-07.svg",
+      "phone-ashbridge-2026-12-08.svg",
+      "phone-ashbridge-2026-12-09.svg",
+      "phone-ashbridge-2026-12-10.svg",
+      "phone-ashbridge-2026-12-11.svg",
+      "phone-ashbridge-2026-12-12.svg",
+      "phone-ashbridge-2026-12-13.svg",
+      "phone-ashbridge-2026-12-14.svg",
+      "phone-ashbridge-2026-12-15.svg",
+      "phone-ashbridge-2026-12-16.svg",
+      "phone-ashbridge-2026-12-17.svg",
+      "phone-ashbridge-2026-12-18.svg",
+      "phone-ashbridge-2026-12-19.svg"
+     ]
+    }
+   }
+  },
+  {
+   "month": "2027-01",
+   "label": "January 2027",
+   "sites": {
+    "Narberth": {
+     "full": "monthly-narberth-2027-01.svg",
+     "fullOverlay": "monthly-narberth-2027-01-overlay.svg",
+     "compact": "monthly-narberth-2027-01-compact.svg",
+     "compactOverlay": "monthly-narberth-2027-01-compact-overlay.svg",
+     "phone": [
+      "phone-narberth-2027-01-01.svg",
+      "phone-narberth-2027-01-02.svg",
+      "phone-narberth-2027-01-03.svg",
+      "phone-narberth-2027-01-04.svg",
+      "phone-narberth-2027-01-05.svg",
+      "phone-narberth-2027-01-06.svg"
+     ]
+    },
+    "Ashbridge": {
+     "full": "monthly-ashbridge-2027-01.svg",
+     "fullOverlay": "monthly-ashbridge-2027-01-overlay.svg",
+     "compact": "monthly-ashbridge-2027-01-compact.svg",
+     "compactOverlay": "monthly-ashbridge-2027-01-compact-overlay.svg",
+     "phone": [
+      "phone-ashbridge-2027-01-01.svg",
+      "phone-ashbridge-2027-01-02.svg",
+      "phone-ashbridge-2027-01-03.svg",
+      "phone-ashbridge-2027-01-04.svg",
+      "phone-ashbridge-2027-01-05.svg",
+      "phone-ashbridge-2027-01-06.svg",
+      "phone-ashbridge-2027-01-07.svg",
+      "phone-ashbridge-2027-01-08.svg",
+      "phone-ashbridge-2027-01-09.svg",
+      "phone-ashbridge-2027-01-10.svg",
+      "phone-ashbridge-2027-01-11.svg",
+      "phone-ashbridge-2027-01-12.svg",
+      "phone-ashbridge-2027-01-13.svg",
+      "phone-ashbridge-2027-01-14.svg",
+      "phone-ashbridge-2027-01-15.svg",
+      "phone-ashbridge-2027-01-16.svg",
+      "phone-ashbridge-2027-01-17.svg",
+      "phone-ashbridge-2027-01-18.svg",
+      "phone-ashbridge-2027-01-19.svg",
+      "phone-ashbridge-2027-01-20.svg",
+      "phone-ashbridge-2027-01-21.svg",
+      "phone-ashbridge-2027-01-22.svg",
+      "phone-ashbridge-2027-01-23.svg",
+      "phone-ashbridge-2027-01-24.svg"
+     ]
+    }
+   }
+  }
+ ],
+ "weeks": [
+  {
+   "monday": "2026-12-14",
+   "label": "Week of December 14 – 18, 2026",
+   "sites": {
+    "Ashbridge": {
+     "square": "weekly-ashbridge-2026-12-14.svg",
+     "letter": "weekly-ashbridge-2026-12-14-letter.svg",
+     "squareOverlay": "weekly-ashbridge-2026-12-14-overlay.svg",
+     "letterOverlay": "weekly-ashbridge-2026-12-14-letter-overlay.svg"
+    }
+   }
+  },
+  {
+   "monday": "2026-12-21",
+   "label": "Week of December 21 – 25, 2026",
+   "sites": {
+    "Ashbridge": {
+     "square": "weekly-ashbridge-2026-12-21.svg",
+     "letter": "weekly-ashbridge-2026-12-21-letter.svg",
+     "squareOverlay": "weekly-ashbridge-2026-12-21-overlay.svg",
+     "letterOverlay": "weekly-ashbridge-2026-12-21-letter-overlay.svg"
+    }
+   }
+  }
+ ],
+ "closures": [
+  {
+   "day": "2026-12-24",
+   "site": "Narberth",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-25",
+   "site": "Narberth",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-28",
+   "site": "Narberth",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-29",
+   "site": "Narberth",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-30",
+   "site": "Narberth",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-31",
+   "site": "Narberth",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2027-01-01",
+   "site": "Narberth",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2027-01-18",
+   "site": "Narberth",
+   "text": "Center Closed For MLK Day",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-09",
+   "site": "Ashbridge",
+   "text": "Center Closed – Parking Lot Inaccessible for Maintenance",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-24",
+   "site": "Ashbridge",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-25",
+   "site": "Ashbridge",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-28",
+   "site": "Ashbridge",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-29",
+   "site": "Ashbridge",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-30",
+   "site": "Ashbridge",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2026-12-31",
+   "site": "Ashbridge",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2027-01-01",
+   "site": "Ashbridge",
+   "text": "Center Closed For Winter Holidays",
+   "source": "calendar"
+  },
+  {
+   "day": "2027-01-18",
+   "site": "Ashbridge",
+   "text": "Center Closed For MLK Day",
+   "source": "calendar"
+  }
+ ],
+ "held": [],
+ "checks": [
+  {
+   "day": "2026-12-16",
+   "site": "Narberth",
+   "title": "Health Zoom with Marisa  - topic tba",
+   "why": "title still has a placeholder"
+  },
+  {
+   "day": "2026-12-18",
+   "site": "Ashbridge",
+   "title": "Watercolor Class: topic* w/Carol Kardon",
+   "why": "title still has a placeholder"
+  },
+  {
+   "day": "2027-01-15",
+   "site": "Ashbridge",
+   "title": "Art Workshop - tbd",
+   "why": "title still has a placeholder"
+  },
+  {
+   "day": "2026-12-16",
+   "site": "Ashbridge",
+   "title": "Health Zoom with Marisa  - topic tba",
+   "why": "title still has a placeholder"
+  }
+ ],
+ "dropped": [
+  {
+   "day": "2026-12-09",
+   "site": "Ashbridge",
+   "title": "Creative Writing (Z)"
+  },
+  {
+   "day": "2026-12-09",
+   "site": "Ashbridge",
+   "title": "[Online Only] Stitch Club - Open to All"
+  }
+ ],
+ "tight": [
+  {
+   "day": "2026-12-08",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "8 programs do not fit even at 7.5px; the last lines are cut off"
+  },
+  {
+   "day": "2026-12-14",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "8 programs only fit at 8px, under the usual 8.7px"
+  },
+  {
+   "day": "2026-12-15",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "6 programs only fit at 8.6px, under the usual 8.7px"
+  },
+  {
+   "day": "2026-12-08",
+   "site": "Ashbridge",
+   "layout": "compact",
+   "why": "4 programs only fit at 8.1px, under the usual 8.7px"
+  },
+  {
+   "day": "2026-12-17",
+   "site": "Ashbridge",
+   "layout": "compact",
+   "why": "6 programs do not fit even at 7.5px; the last lines are cut off"
+  },
+  {
+   "day": "2027-01-11",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "9 programs only fit at 7.7px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-14",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "7 programs only fit at 8.4px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-19",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "7 programs only fit at 7.7px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-22",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "5 programs only fit at 8.6px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-25",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "8 programs only fit at 7.7px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-26",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "6 programs only fit at 8.4px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-28",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "8 programs only fit at 7.6px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-01",
+   "site": "Ashbridge",
+   "layout": "phone",
+   "why": "24 phone slides, more than one post holds (20); the page splits them into posts"
+  }
+ ],
+ "links": {
+  "Narberth": {
+   "thisMonth": {
+    "file": "monthly-narberth-this-month.svg",
+    "label": "December 2026"
+   },
+   "nextMonth": {
+    "file": "monthly-narberth-next-month.svg",
+    "label": "January 2027"
+   }
+  },
+  "Ashbridge": {
+   "thisMonth": {
+    "file": "monthly-ashbridge-this-month.svg",
+    "label": "December 2026"
+   },
+   "nextMonth": {
+    "file": "monthly-ashbridge-next-month.svg",
+    "label": "January 2027"
+   }
+  }
+ },
+ "single": "",
+ "backgrounds": {
+  "monthly": "monthly-{site}.png",
+  "weekly": "",
+  "letter": ""
+ }
+}
