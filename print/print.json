@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-15T20:32:54.617Z",
+ "builtAt": "2026-12-15T20:54:40.054Z",
  "today": "2026-12-15",
  "months": [
   {
@@ -10,29 +10,7 @@
      "full": "monthly-ashbridge-2026-12.svg",
      "fullOverlay": "monthly-ashbridge-2026-12-overlay.svg",
      "compact": "monthly-ashbridge-2026-12-compact.svg",
-     "compactOverlay": "monthly-ashbridge-2026-12-compact-overlay.svg",
-     "phone": [
-      "phone-ashbridge-2026-12-01.svg",
-      "phone-ashbridge-2026-12-02.svg",
-      "phone-ashbridge-2026-12-03.svg",
-      "phone-ashbridge-2026-12-04.svg",
-      "phone-ashbridge-2026-12-05.svg",
-      "phone-ashbridge-2026-12-06.svg",
-      "phone-ashbridge-2026-12-07.svg",
-      "phone-ashbridge-2026-12-08.svg",
-      "phone-ashbridge-2026-12-09.svg",
-      "phone-ashbridge-2026-12-10.svg",
-      "phone-ashbridge-2026-12-11.svg",
-      "phone-ashbridge-2026-12-12.svg",
-      "phone-ashbridge-2026-12-13.svg",
-      "phone-ashbridge-2026-12-14.svg",
-      "phone-ashbridge-2026-12-15.svg",
-      "phone-ashbridge-2026-12-16.svg",
-      "phone-ashbridge-2026-12-17.svg",
-      "phone-ashbridge-2026-12-18.svg",
-      "phone-ashbridge-2026-12-19.svg",
-      "phone-ashbridge-2026-12-20.svg"
-     ]
+     "compactOverlay": "monthly-ashbridge-2026-12-compact-overlay.svg"
     }
    }
   },
@@ -44,33 +22,7 @@
      "full": "monthly-ashbridge-2027-01.svg",
      "fullOverlay": "monthly-ashbridge-2027-01-overlay.svg",
      "compact": "monthly-ashbridge-2027-01-compact.svg",
-     "compactOverlay": "monthly-ashbridge-2027-01-compact-overlay.svg",
-     "phone": [
-      "phone-ashbridge-2027-01-01.svg",
-      "phone-ashbridge-2027-01-02.svg",
-      "phone-ashbridge-2027-01-03.svg",
-      "phone-ashbridge-2027-01-04.svg",
-      "phone-ashbridge-2027-01-05.svg",
-      "phone-ashbridge-2027-01-06.svg",
-      "phone-ashbridge-2027-01-07.svg",
-      "phone-ashbridge-2027-01-08.svg",
-      "phone-ashbridge-2027-01-09.svg",
-      "phone-ashbridge-2027-01-10.svg",
-      "phone-ashbridge-2027-01-11.svg",
-      "phone-ashbridge-2027-01-12.svg",
-      "phone-ashbridge-2027-01-13.svg",
-      "phone-ashbridge-2027-01-14.svg",
-      "phone-ashbridge-2027-01-15.svg",
-      "phone-ashbridge-2027-01-16.svg",
-      "phone-ashbridge-2027-01-17.svg",
-      "phone-ashbridge-2027-01-18.svg",
-      "phone-ashbridge-2027-01-19.svg",
-      "phone-ashbridge-2027-01-20.svg",
-      "phone-ashbridge-2027-01-21.svg",
-      "phone-ashbridge-2027-01-22.svg",
-      "phone-ashbridge-2027-01-23.svg",
-      "phone-ashbridge-2027-01-24.svg"
-     ]
+     "compactOverlay": "monthly-ashbridge-2027-01-compact-overlay.svg"
     }
    }
   }
@@ -81,10 +33,19 @@
    "label": "Week of December 14 – 18, 2026",
    "sites": {
     "Ashbridge": {
+     "phone": [
+      "phone-ashbridge-2026-12-14-01.svg",
+      "phone-ashbridge-2026-12-14-02.svg",
+      "phone-ashbridge-2026-12-14-03.svg",
+      "phone-ashbridge-2026-12-14-04.svg",
+      "phone-ashbridge-2026-12-14-05.svg",
+      "phone-ashbridge-2026-12-14-06.svg"
+     ],
      "square": "weekly-ashbridge-2026-12-14.svg",
      "letter": "weekly-ashbridge-2026-12-14-letter.svg",
      "squareOverlay": "weekly-ashbridge-2026-12-14-overlay.svg",
-     "letterOverlay": "weekly-ashbridge-2026-12-14-letter-overlay.svg"
+     "letterOverlay": "weekly-ashbridge-2026-12-14-letter-overlay.svg",
+     "phoneZip": "phone-ashbridge-2026-12-14.zip"
     }
    }
   },
@@ -93,10 +54,17 @@
    "label": "Week of December 21 – 25, 2026",
    "sites": {
     "Ashbridge": {
+     "phone": [
+      "phone-ashbridge-2026-12-21-01.svg",
+      "phone-ashbridge-2026-12-21-02.svg",
+      "phone-ashbridge-2026-12-21-03.svg",
+      "phone-ashbridge-2026-12-21-04.svg"
+     ],
      "square": "weekly-ashbridge-2026-12-21.svg",
      "letter": "weekly-ashbridge-2026-12-21-letter.svg",
      "squareOverlay": "weekly-ashbridge-2026-12-21-overlay.svg",
-     "letterOverlay": "weekly-ashbridge-2026-12-21-letter-overlay.svg"
+     "letterOverlay": "weekly-ashbridge-2026-12-21-letter-overlay.svg",
+     "phoneZip": "phone-ashbridge-2026-12-21.zip"
     }
    }
   }
@@ -262,12 +230,6 @@
    "site": "Ashbridge",
    "layout": "full",
    "why": "8 programs only fit at 7.6px, under the usual 8.7px"
-  },
-  {
-   "day": "2027-01-01",
-   "site": "Ashbridge",
-   "layout": "phone",
-   "why": "24 phone slides, more than one post holds (20); the page splits them into posts"
   }
  ],
  "links": {
@@ -279,6 +241,20 @@
    "nextMonth": {
     "file": "monthly-ashbridge-next-month.svg",
     "label": "January 2027"
+   },
+   "thisWeek": {
+    "label": "Week of December 14 – 18, 2026",
+    "monday": "2026-12-14",
+    "flyer": "weekly-ashbridge-this-week.svg",
+    "letter": "weekly-ashbridge-this-week-letter.svg",
+    "phoneZip": "phone-ashbridge-this-week.zip"
+   },
+   "nextWeek": {
+    "label": "Week of December 21 – 25, 2026",
+    "monday": "2026-12-21",
+    "flyer": "weekly-ashbridge-next-week.svg",
+    "letter": "weekly-ashbridge-next-week-letter.svg",
+    "phoneZip": "phone-ashbridge-next-week.zip"
    }
   },
   "Narberth": {
@@ -297,5 +273,107 @@
   "monthly": "monthly-{site}.png",
   "weekly": "",
   "letter": ""
- }
+ },
+ "zips": [
+  {
+   "name": "phone-ashbridge-2026-12-14.zip",
+   "files": [
+    [
+     "phone-ashbridge-2026-12-14-01.png",
+     "NHSC Ashbridge week of Dec 14 - 01.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-02.png",
+     "NHSC Ashbridge week of Dec 14 - 02.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-03.png",
+     "NHSC Ashbridge week of Dec 14 - 03.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-04.png",
+     "NHSC Ashbridge week of Dec 14 - 04.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-05.png",
+     "NHSC Ashbridge week of Dec 14 - 05.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-06.png",
+     "NHSC Ashbridge week of Dec 14 - 06.png"
+    ]
+   ]
+  },
+  {
+   "name": "phone-ashbridge-this-week.zip",
+   "files": [
+    [
+     "phone-ashbridge-2026-12-14-01.png",
+     "NHSC Ashbridge week of Dec 14 - 01.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-02.png",
+     "NHSC Ashbridge week of Dec 14 - 02.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-03.png",
+     "NHSC Ashbridge week of Dec 14 - 03.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-04.png",
+     "NHSC Ashbridge week of Dec 14 - 04.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-05.png",
+     "NHSC Ashbridge week of Dec 14 - 05.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-14-06.png",
+     "NHSC Ashbridge week of Dec 14 - 06.png"
+    ]
+   ]
+  },
+  {
+   "name": "phone-ashbridge-2026-12-21.zip",
+   "files": [
+    [
+     "phone-ashbridge-2026-12-21-01.png",
+     "NHSC Ashbridge week of Dec 21 - 01.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-21-02.png",
+     "NHSC Ashbridge week of Dec 21 - 02.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-21-03.png",
+     "NHSC Ashbridge week of Dec 21 - 03.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-21-04.png",
+     "NHSC Ashbridge week of Dec 21 - 04.png"
+    ]
+   ]
+  },
+  {
+   "name": "phone-ashbridge-next-week.zip",
+   "files": [
+    [
+     "phone-ashbridge-2026-12-21-01.png",
+     "NHSC Ashbridge week of Dec 21 - 01.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-21-02.png",
+     "NHSC Ashbridge week of Dec 21 - 02.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-21-03.png",
+     "NHSC Ashbridge week of Dec 21 - 03.png"
+    ],
+    [
+     "phone-ashbridge-2026-12-21-04.png",
+     "NHSC Ashbridge week of Dec 21 - 04.png"
+    ]
+   ]
+  }
+ ]
 }
