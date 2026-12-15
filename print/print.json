@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-15T20:54:40.054Z",
+ "builtAt": "2026-12-15T21:09:12.122Z",
  "today": "2026-12-15",
  "months": [
   {
@@ -199,13 +199,19 @@
    "day": "2027-01-14",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "7 programs only fit at 8.4px, under the usual 8.7px"
+   "why": "8 programs only fit at 7.6px, under the usual 8.7px"
   },
   {
    "day": "2027-01-19",
    "site": "Ashbridge",
    "layout": "full",
    "why": "7 programs only fit at 7.7px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-21",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "7 programs only fit at 8.4px, under the usual 8.7px"
   },
   {
    "day": "2027-01-22",
@@ -229,7 +235,7 @@
    "day": "2027-01-28",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs only fit at 7.6px, under the usual 8.7px"
+   "why": "9 programs do not fit even at 7.5px; the last lines are cut off"
   }
  ],
  "links": {
