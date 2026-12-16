@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-16T17:14:15.541Z",
+ "builtAt": "2026-12-16T19:33:50.275Z",
  "today": "2026-12-16",
  "months": [
   {
@@ -163,79 +163,79 @@
    "day": "2026-12-08",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs do not fit even at 7.5px; the last lines are cut off"
+   "why": "8 programs: shortened 1 name; smaller text (7.5px); left off 2 end times"
   },
   {
    "day": "2026-12-14",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs only fit at 8px, under the usual 8.7px"
+   "why": "8 programs: left off 1 subtitle"
   },
   {
    "day": "2026-12-15",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "6 programs only fit at 8.6px, under the usual 8.7px"
+   "why": "6 programs: shortened 1 name"
   },
   {
    "day": "2026-12-08",
    "site": "Ashbridge",
    "layout": "compact",
-   "why": "4 programs only fit at 8.1px, under the usual 8.7px"
+   "why": "4 programs: smaller text (8.1px)"
   },
   {
    "day": "2026-12-17",
    "site": "Ashbridge",
    "layout": "compact",
-   "why": "7 programs do not fit even at 7.5px; the last lines are cut off"
+   "why": "7 programs: left off No Mat Yoga, No World Affairs, No Zumba Gold w/ Rosanna, No Glee Club"
   },
   {
    "day": "2027-01-11",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "9 programs only fit at 7.7px, under the usual 8.7px"
+   "why": "9 programs: left off 1 last name; smaller text (8.4px)"
   },
   {
    "day": "2027-01-14",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs only fit at 7.6px, under the usual 8.7px"
+   "why": "8 programs: left off No Glee Club; shortened 1 name; smaller text (8.4px)"
   },
   {
    "day": "2027-01-19",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "7 programs only fit at 8px, under the usual 8.7px"
+   "why": "7 programs: shortened 1 name; smaller text (8px)"
   },
   {
    "day": "2027-01-21",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "7 programs only fit at 8.4px, under the usual 8.7px"
+   "why": "7 programs: left off No Glee Club"
   },
   {
    "day": "2027-01-22",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "5 programs only fit at 8.6px, under the usual 8.7px"
+   "why": "5 programs: shortened 1 name"
   },
   {
    "day": "2027-01-25",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs only fit at 7.7px, under the usual 8.7px"
+   "why": "8 programs: left off 1 last name; smaller text (8.4px)"
   },
   {
    "day": "2027-01-26",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "6 programs only fit at 8.4px, under the usual 8.7px"
+   "why": "6 programs: shortened 1 name; smaller text (8.4px)"
   },
   {
    "day": "2027-01-28",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "9 programs do not fit even at 7.5px; the last lines are cut off"
+   "why": "9 programs: left off No Glee Club; shortened 1 name; smaller text (7.6px)"
   }
  ],
  "links": {
@@ -275,6 +275,7 @@
   }
  },
  "single": "Ashbridge",
+ "renderAll": "1797449630209",
  "backgrounds": {
   "monthly": "monthly-{site}.png",
   "weekly": "",
