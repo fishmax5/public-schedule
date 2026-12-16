@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-16T16:12:22.772Z",
+ "builtAt": "2026-12-16T17:14:15.541Z",
  "today": "2026-12-16",
  "months": [
   {
@@ -205,13 +205,19 @@
    "day": "2027-01-19",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "7 programs only fit at 7.7px, under the usual 8.7px"
+   "why": "7 programs only fit at 8px, under the usual 8.7px"
   },
   {
    "day": "2027-01-21",
    "site": "Ashbridge",
    "layout": "full",
    "why": "7 programs only fit at 8.4px, under the usual 8.7px"
+  },
+  {
+   "day": "2027-01-22",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "5 programs only fit at 8.6px, under the usual 8.7px"
   },
   {
    "day": "2027-01-25",
@@ -375,5 +381,6 @@
     ]
    ]
   }
- ]
+ ],
+ "text": "schedule-text.html"
 }
