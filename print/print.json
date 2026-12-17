@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-17T17:13:08.974Z",
+ "builtAt": "2026-12-17T18:47:43.081Z",
  "today": "2026-12-17",
  "months": [
   {
@@ -235,13 +235,7 @@
    "day": "2027-01-28",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "10 programs: left off No Glee Club; shortened 1 name; smaller text (7.5px); left off 1 end time"
-  },
-  {
-   "day": "2027-01-28",
-   "site": "Ashbridge",
-   "layout": "compact",
-   "why": "4 programs: left off No Glee Club; smaller text (8.1px)"
+   "why": "9 programs: left off No Glee Club; shortened 1 name; smaller text (7.6px)"
   }
  ],
  "links": {
