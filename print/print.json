@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-16T20:16:31.644Z",
+ "builtAt": "2026-12-17T04:53:28.647Z",
  "today": "2026-12-16",
  "months": [
   {
@@ -230,6 +230,12 @@
    "site": "Ashbridge",
    "layout": "full",
    "why": "6 programs: shortened 1 name; smaller text (8.4px)"
+  },
+  {
+   "day": "2027-01-27",
+   "site": "Ashbridge",
+   "layout": "full",
+   "why": "7 programs: left off 1 subtitle"
   },
   {
    "day": "2027-01-28",
