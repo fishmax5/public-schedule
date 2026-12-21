@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-21T15:05:58.399Z",
+ "builtAt": "2026-12-21T16:04:20.922Z",
  "today": "2026-12-21",
  "months": [
   {
@@ -128,12 +128,6 @@
    "site": "Ashbridge",
    "title": "Watercolor Class: topic* w/Carol Kardon",
    "why": "title still has a placeholder"
-  },
-  {
-   "day": "2026-12-16",
-   "site": "Ashbridge",
-   "title": "Health Zoom with Marisa  - topic tba",
-   "why": "title still has a placeholder"
   }
  ],
  "dropped": [
@@ -258,12 +252,14 @@
   }
  },
  "single": "Ashbridge",
- "renderAll": "1797865558292",
+ "renderAll": "1797869060725",
  "backgrounds": {
   "monthly": "monthly-{site}.png",
   "weekly": "",
   "letter": ""
  },
+ "extraPages": {},
+ "uploadUrl": "https://script.google.com/macros/s/AKfycbzg1asWnU2aKfLOflWROcl59XvsM38QtlY7fb7TUhhMN_gsGSNIGwiJW3lfsifqINJt/exec?mode=extra-page",
  "zips": [
   {
    "name": "phone-ashbridge-2026-12-21.zip",
