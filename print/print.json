@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-21T16:04:20.922Z",
+ "builtAt": "2026-12-21T16:19:13.077Z",
  "today": "2026-12-21",
  "months": [
   {
@@ -252,14 +252,14 @@
   }
  },
  "single": "Ashbridge",
- "renderAll": "1797869060725",
+ "renderAll": "1797869953007",
  "backgrounds": {
   "monthly": "monthly-{site}.png",
   "weekly": "",
   "letter": ""
  },
  "extraPages": {},
- "uploadUrl": "https://script.google.com/macros/s/AKfycbzg1asWnU2aKfLOflWROcl59XvsM38QtlY7fb7TUhhMN_gsGSNIGwiJW3lfsifqINJt/exec?mode=extra-page",
+ "uploadUrl": "https://script.google.com/macros/s/AKfycbzg1asWnU2aKfLOflWROcl59XvsM38QtlY7fb7TUhhMN_gsGSNIGwiJW3lfsifqINJt/exec",
  "zips": [
   {
    "name": "phone-ashbridge-2026-12-21.zip",
