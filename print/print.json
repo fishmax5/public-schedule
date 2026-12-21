@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-21T16:38:12.844Z",
+ "builtAt": "2026-12-21T16:58:32.545Z",
  "today": "2026-12-21",
  "months": [
   {
@@ -128,9 +128,26 @@
    "site": "Ashbridge",
    "title": "Watercolor Class: topic* w/Carol Kardon",
    "why": "title still has a placeholder"
+  },
+  {
+   "day": "2027-01-11",
+   "site": "Ashbridge",
+   "title": "Art Inspiration with Jane Snafter topic: Mixed Media",
+   "why": "title still has a placeholder"
+  },
+  {
+   "day": "2027-01-25",
+   "site": "Ashbridge",
+   "title": "Art Inspiration with Jane Shafter topic: Create Designs and Patterns",
+   "why": "title still has a placeholder"
   }
  ],
  "dropped": [
+  {
+   "day": "2026-12-29",
+   "site": "Ashbridge",
+   "title": "Chair Yoga - offsite - at The PALM in Ardmore with Roe"
+  },
   {
    "day": "2026-12-09",
    "site": "Ashbridge",
@@ -171,7 +188,7 @@
    "day": "2027-01-11",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "9 programs: left off 1 last name; smaller text (8.4px)"
+   "why": "9 programs: left off 1 last name; left off 1 subtitle; smaller text (8.4px)"
   },
   {
    "day": "2027-01-14",
@@ -195,7 +212,7 @@
    "day": "2027-01-25",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs: left off 1 last name; smaller text (8.4px)"
+   "why": "8 programs: left off 1 last name; left off 1 subtitle; smaller text (8.4px)"
   },
   {
    "day": "2027-01-26",
@@ -253,7 +270,17 @@
   "weekly": "",
   "letter": ""
  },
- "extraPages": {},
+ "extraPages": {
+  "monthly-ashbridge-2027-01.svg": [
+   "extra-pages/96cd885316f22436.pdf"
+  ],
+  "monthly-ashbridge-next-month.svg": [
+   "extra-pages/96cd885316f22436.pdf"
+  ],
+  "monthly-narberth-next-month.svg": [
+   "extra-pages/96cd885316f22436.pdf"
+  ]
+ },
  "uploadUrl": "https://script.google.com/macros/s/AKfycbzg1asWnU2aKfLOflWROcl59XvsM38QtlY7fb7TUhhMN_gsGSNIGwiJW3lfsifqINJt/exec",
  "zips": [
   {
