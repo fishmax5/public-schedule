@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-21T16:19:13.077Z",
+ "builtAt": "2026-12-21T16:35:14.008Z",
  "today": "2026-12-21",
  "months": [
   {
@@ -132,11 +132,6 @@
  ],
  "dropped": [
   {
-   "day": "2026-12-29",
-   "site": "Ashbridge",
-   "title": "Chair Yoga - offsite - at The PALM in Ardmore with Roe"
-  },
-  {
    "day": "2026-12-09",
    "site": "Ashbridge",
    "title": "Creative Writing (Z)"
@@ -252,7 +247,7 @@
   }
  },
  "single": "Ashbridge",
- "renderAll": "1797869953007",
+ "renderAll": "1797870913824",
  "backgrounds": {
   "monthly": "monthly-{site}.png",
   "weekly": "",
