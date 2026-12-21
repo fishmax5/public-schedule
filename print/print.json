@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-21T16:58:32.545Z",
+ "builtAt": "2026-12-21T17:52:00.902Z",
  "today": "2026-12-21",
  "months": [
   {
@@ -130,24 +130,19 @@
    "why": "title still has a placeholder"
   },
   {
-   "day": "2027-01-11",
+   "day": "2027-01-04",
    "site": "Ashbridge",
-   "title": "Art Inspiration with Jane Snafter topic: Mixed Media",
+   "title": "Art Inspiration with Jane Shafter topic: Still LIfe",
    "why": "title still has a placeholder"
   },
   {
-   "day": "2027-01-25",
+   "day": "2027-01-11",
    "site": "Ashbridge",
-   "title": "Art Inspiration with Jane Shafter topic: Create Designs and Patterns",
+   "title": "Art Inspiration with Jane Shafter topic: Mixed Media",
    "why": "title still has a placeholder"
   }
  ],
  "dropped": [
-  {
-   "day": "2026-12-29",
-   "site": "Ashbridge",
-   "title": "Chair Yoga - offsite - at The PALM in Ardmore with Roe"
-  },
   {
    "day": "2026-12-09",
    "site": "Ashbridge",
@@ -212,7 +207,7 @@
    "day": "2027-01-25",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs: left off 1 last name; left off 1 subtitle; smaller text (8.4px)"
+   "why": "8 programs: left off No Art Inspiration w/ Jane Shafter – Create Pattern and Design; left off 1 last name"
   },
   {
    "day": "2027-01-26",
