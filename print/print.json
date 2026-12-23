@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-23T10:58:07.728Z",
+ "builtAt": "2026-12-23T17:29:13.668Z",
  "today": "2026-12-23",
  "months": [
   {
@@ -177,7 +177,7 @@
    "day": "2026-12-17",
    "site": "Ashbridge",
    "layout": "compact",
-   "why": "7 programs: left off No Mat Yoga, No World Affairs, No Zumba Gold w/ Rosanna, No Glee Club"
+   "why": "7 programs: left off No World Affairs, No Zumba Gold w/ Rosanna, No Glee Club"
   },
   {
    "day": "2027-01-11",
@@ -189,19 +189,13 @@
    "day": "2027-01-14",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs: left off No Glee Club; shortened 1 name; smaller text (8.4px)"
+   "why": "8 programs: left off No Glee Club; shortened 1 name"
   },
   {
    "day": "2027-01-19",
    "site": "Ashbridge",
    "layout": "full",
    "why": "7 programs: shortened 1 name; smaller text (8.4px)"
-  },
-  {
-   "day": "2027-01-21",
-   "site": "Ashbridge",
-   "layout": "full",
-   "why": "7 programs: left off No Glee Club"
   },
   {
    "day": "2027-01-25",
@@ -219,7 +213,7 @@
    "day": "2027-01-28",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "9 programs: left off No Glee Club; shortened 1 name; smaller text (7.6px)"
+   "why": "9 programs: left off No Glee Club; shortened 1 name; smaller text (8.4px)"
   }
  ],
  "links": {
