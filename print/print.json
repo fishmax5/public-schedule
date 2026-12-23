@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-23T17:29:13.668Z",
+ "builtAt": "2026-12-23T17:41:24.651Z",
  "today": "2026-12-23",
  "months": [
   {
@@ -159,19 +159,13 @@
    "day": "2026-12-08",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "8 programs: shortened 1 name; smaller text (7.5px); left off 1 end time"
+   "why": "8 programs: shortened 1 name; smaller text (8px)"
   },
   {
    "day": "2026-12-14",
    "site": "Ashbridge",
    "layout": "full",
    "why": "8 programs: left off 1 subtitle"
-  },
-  {
-   "day": "2026-12-15",
-   "site": "Ashbridge",
-   "layout": "full",
-   "why": "6 programs: shortened 1 name"
   },
   {
    "day": "2026-12-17",
@@ -195,7 +189,7 @@
    "day": "2027-01-19",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "7 programs: shortened 1 name; smaller text (8.4px)"
+   "why": "7 programs: shortened 1 name"
   },
   {
    "day": "2027-01-25",
@@ -207,7 +201,7 @@
    "day": "2027-01-26",
    "site": "Ashbridge",
    "layout": "full",
-   "why": "6 programs: shortened 1 name; smaller text (8.4px)"
+   "why": "6 programs: shortened 1 name"
   },
   {
    "day": "2027-01-28",
