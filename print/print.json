@@ -1,19 +1,7 @@
 {
- "builtAt": "2026-12-31T11:50:07.549Z",
- "today": "2026-12-31",
+ "builtAt": "2027-01-01T11:00:13.147Z",
+ "today": "2027-01-01",
  "months": [
-  {
-   "month": "2026-12",
-   "label": "December 2026",
-   "sites": {
-    "Ashbridge": {
-     "full": "monthly-ashbridge-2026-12.svg",
-     "fullOverlay": "monthly-ashbridge-2026-12-overlay.svg",
-     "compact": "monthly-ashbridge-2026-12-compact.svg",
-     "compactOverlay": "monthly-ashbridge-2026-12-compact-overlay.svg"
-    }
-   }
-  },
   {
    "month": "2027-01",
    "label": "January 2027",
@@ -23,6 +11,18 @@
      "fullOverlay": "monthly-ashbridge-2027-01-overlay.svg",
      "compact": "monthly-ashbridge-2027-01-compact.svg",
      "compactOverlay": "monthly-ashbridge-2027-01-compact-overlay.svg"
+    }
+   }
+  },
+  {
+   "month": "2027-02",
+   "label": "February 2027",
+   "sites": {
+    "Ashbridge": {
+     "full": "monthly-ashbridge-2027-02.svg",
+     "fullOverlay": "monthly-ashbridge-2027-02-overlay.svg",
+     "compact": "monthly-ashbridge-2027-02-compact.svg",
+     "compactOverlay": "monthly-ashbridge-2027-02-compact-overlay.svg"
     }
    }
   }
@@ -69,24 +69,6 @@
  ],
  "closures": [
   {
-   "day": "2026-12-09",
-   "site": "Ashbridge",
-   "text": "Center Closed – Parking Lot Inaccessible for Maintenance",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-24",
-   "site": "Ashbridge",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-25",
-   "site": "Ashbridge",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
    "day": "2026-12-28",
    "site": "Ashbridge",
    "text": "Center Closed For Winter Holidays",
@@ -121,16 +103,16 @@
    "site": "Ashbridge",
    "text": "Center Closed For MLK Day",
    "source": "calendar"
+  },
+  {
+   "day": "2027-02-15",
+   "site": "Ashbridge",
+   "text": "Center Closed – Presidents Day",
+   "source": "calendar"
   }
  ],
  "held": [],
  "checks": [
-  {
-   "day": "2026-12-18",
-   "site": "Ashbridge",
-   "title": "Watercolor Class: topic* w/Carol Kardon",
-   "why": "title still has a placeholder"
-  },
   {
    "day": "2027-01-04",
    "site": "Ashbridge",
@@ -146,35 +128,37 @@
  ],
  "dropped": [
   {
-   "day": "2026-12-09",
+   "day": "2027-02-15",
    "site": "Ashbridge",
-   "title": "Creative Writing (Z)"
+   "title": "Monday T'ai Chi with Rosie [Waitlisting]"
   },
   {
-   "day": "2026-12-09",
+   "day": "2027-02-15",
    "site": "Ashbridge",
-   "title": "[Online Only] Stitch Club - Open to All"
+   "title": "Walking Club"
+  },
+  {
+   "day": "2027-02-15",
+   "site": "Ashbridge",
+   "title": "Carousel Connections Choir"
+  },
+  {
+   "day": "2027-02-15",
+   "site": "Ashbridge",
+   "title": "Bingocise [Week 10 of 10]"
+  },
+  {
+   "day": "2027-02-15",
+   "site": "Ashbridge",
+   "title": "Art Inspiration with Jane Shafter"
+  },
+  {
+   "day": "2027-02-15",
+   "site": "Ashbridge",
+   "title": "Full Circle (Z)"
   }
  ],
  "tight": [
-  {
-   "day": "2026-12-08",
-   "site": "Ashbridge",
-   "layout": "full",
-   "why": "8 programs: shortened 1 name; smaller text (8px)"
-  },
-  {
-   "day": "2026-12-14",
-   "site": "Ashbridge",
-   "layout": "full",
-   "why": "8 programs: left off 1 subtitle"
-  },
-  {
-   "day": "2026-12-17",
-   "site": "Ashbridge",
-   "layout": "compact",
-   "why": "7 programs: left off No World Affairs, No Zumba Gold w/ Rosanna, No Glee Club"
-  },
   {
    "day": "2027-01-11",
    "site": "Ashbridge",
@@ -216,11 +200,11 @@
   "Ashbridge": {
    "thisMonth": {
     "file": "monthly-ashbridge-this-month.svg",
-    "label": "December 2026"
+    "label": "January 2027"
    },
    "nextMonth": {
     "file": "monthly-ashbridge-next-month.svg",
-    "label": "January 2027"
+    "label": "February 2027"
    },
    "thisWeek": {
     "label": "Week of Dec 28 – Jan 1, 2027",
@@ -240,11 +224,11 @@
   "Narberth": {
    "thisMonth": {
     "file": "monthly-narberth-this-month.svg",
-    "label": "December 2026 (shared with Ashbridge)"
+    "label": "January 2027 (shared with Ashbridge)"
    },
    "nextMonth": {
     "file": "monthly-narberth-next-month.svg",
-    "label": "January 2027 (shared with Ashbridge)"
+    "label": "February 2027 (shared with Ashbridge)"
    }
   }
  },
@@ -259,10 +243,10 @@
   "monthly-ashbridge-2027-01.svg": [
    "extra-pages/96cd885316f22436.pdf"
   ],
-  "monthly-ashbridge-next-month.svg": [
+  "monthly-ashbridge-this-month.svg": [
    "extra-pages/96cd885316f22436.pdf"
   ],
-  "monthly-narberth-next-month.svg": [
+  "monthly-narberth-this-month.svg": [
    "extra-pages/96cd885316f22436.pdf"
   ]
  },
