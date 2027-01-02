@@ -1,6 +1,6 @@
 {
- "builtAt": "2027-01-01T11:00:13.147Z",
- "today": "2027-01-01",
+ "builtAt": "2027-01-02T10:56:29.528Z",
+ "today": "2027-01-02",
  "months": [
   {
    "month": "2027-01",
@@ -29,23 +29,6 @@
  ],
  "weeks": [
   {
-   "monday": "2026-12-28",
-   "label": "Week of Dec 28 – Jan 1, 2027",
-   "sites": {
-    "Ashbridge": {
-     "phone": [
-      "phone-ashbridge-2026-12-28-01.svg",
-      "phone-ashbridge-2026-12-28-02.svg"
-     ],
-     "square": "weekly-ashbridge-2026-12-28.svg",
-     "letter": "weekly-ashbridge-2026-12-28-letter.svg",
-     "squareOverlay": "weekly-ashbridge-2026-12-28-overlay.svg",
-     "letterOverlay": "weekly-ashbridge-2026-12-28-letter-overlay.svg",
-     "phoneZip": "phone-ashbridge-2026-12-28.zip"
-    }
-   }
-  },
-  {
    "monday": "2027-01-04",
    "label": "Week of January 4 – 8, 2027",
    "sites": {
@@ -65,33 +48,31 @@
      "phoneZip": "phone-ashbridge-2027-01-04.zip"
     }
    }
+  },
+  {
+   "monday": "2027-01-11",
+   "label": "Week of January 11 – 15, 2027",
+   "sites": {
+    "Ashbridge": {
+     "phone": [
+      "phone-ashbridge-2027-01-11-01.svg",
+      "phone-ashbridge-2027-01-11-02.svg",
+      "phone-ashbridge-2027-01-11-03.svg",
+      "phone-ashbridge-2027-01-11-04.svg",
+      "phone-ashbridge-2027-01-11-05.svg",
+      "phone-ashbridge-2027-01-11-06.svg",
+      "phone-ashbridge-2027-01-11-07.svg"
+     ],
+     "square": "weekly-ashbridge-2027-01-11.svg",
+     "letter": "weekly-ashbridge-2027-01-11-letter.svg",
+     "squareOverlay": "weekly-ashbridge-2027-01-11-overlay.svg",
+     "letterOverlay": "weekly-ashbridge-2027-01-11-letter-overlay.svg",
+     "phoneZip": "phone-ashbridge-2027-01-11.zip"
+    }
+   }
   }
  ],
  "closures": [
-  {
-   "day": "2026-12-28",
-   "site": "Ashbridge",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-29",
-   "site": "Ashbridge",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-30",
-   "site": "Ashbridge",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
-  {
-   "day": "2026-12-31",
-   "site": "Ashbridge",
-   "text": "Center Closed For Winter Holidays",
-   "source": "calendar"
-  },
   {
    "day": "2027-01-01",
    "site": "Ashbridge",
@@ -207,15 +188,15 @@
     "label": "February 2027"
    },
    "thisWeek": {
-    "label": "Week of Dec 28 – Jan 1, 2027",
-    "monday": "2026-12-28",
+    "label": "Week of January 4 – 8, 2027",
+    "monday": "2027-01-04",
     "flyer": "weekly-ashbridge-this-week.svg",
     "letter": "weekly-ashbridge-this-week-letter.svg",
     "phoneZip": "phone-ashbridge-this-week.zip"
    },
    "nextWeek": {
-    "label": "Week of January 4 – 8, 2027",
-    "monday": "2027-01-04",
+    "label": "Week of January 11 – 15, 2027",
+    "monday": "2027-01-11",
     "flyer": "weekly-ashbridge-next-week.svg",
     "letter": "weekly-ashbridge-next-week-letter.svg",
     "phoneZip": "phone-ashbridge-next-week.zip"
@@ -253,32 +234,6 @@
  "uploadUrl": "https://script.google.com/macros/s/AKfycbzg1asWnU2aKfLOflWROcl59XvsM38QtlY7fb7TUhhMN_gsGSNIGwiJW3lfsifqINJt/exec",
  "zips": [
   {
-   "name": "phone-ashbridge-2026-12-28.zip",
-   "files": [
-    [
-     "phone-ashbridge-2026-12-28-01.png",
-     "NHSC Ashbridge week of Dec 28 - 01.png"
-    ],
-    [
-     "phone-ashbridge-2026-12-28-02.png",
-     "NHSC Ashbridge week of Dec 28 - 02.png"
-    ]
-   ]
-  },
-  {
-   "name": "phone-ashbridge-this-week.zip",
-   "files": [
-    [
-     "phone-ashbridge-2026-12-28-01.png",
-     "NHSC Ashbridge week of Dec 28 - 01.png"
-    ],
-    [
-     "phone-ashbridge-2026-12-28-02.png",
-     "NHSC Ashbridge week of Dec 28 - 02.png"
-    ]
-   ]
-  },
-  {
    "name": "phone-ashbridge-2027-01-04.zip",
    "files": [
     [
@@ -308,7 +263,7 @@
    ]
   },
   {
-   "name": "phone-ashbridge-next-week.zip",
+   "name": "phone-ashbridge-this-week.zip",
    "files": [
     [
      "phone-ashbridge-2027-01-04-01.png",
@@ -333,6 +288,72 @@
     [
      "phone-ashbridge-2027-01-04-06.png",
      "NHSC Ashbridge week of Jan 4 - 06.png"
+    ]
+   ]
+  },
+  {
+   "name": "phone-ashbridge-2027-01-11.zip",
+   "files": [
+    [
+     "phone-ashbridge-2027-01-11-01.png",
+     "NHSC Ashbridge week of Jan 11 - 01.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-02.png",
+     "NHSC Ashbridge week of Jan 11 - 02.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-03.png",
+     "NHSC Ashbridge week of Jan 11 - 03.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-04.png",
+     "NHSC Ashbridge week of Jan 11 - 04.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-05.png",
+     "NHSC Ashbridge week of Jan 11 - 05.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-06.png",
+     "NHSC Ashbridge week of Jan 11 - 06.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-07.png",
+     "NHSC Ashbridge week of Jan 11 - 07.png"
+    ]
+   ]
+  },
+  {
+   "name": "phone-ashbridge-next-week.zip",
+   "files": [
+    [
+     "phone-ashbridge-2027-01-11-01.png",
+     "NHSC Ashbridge week of Jan 11 - 01.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-02.png",
+     "NHSC Ashbridge week of Jan 11 - 02.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-03.png",
+     "NHSC Ashbridge week of Jan 11 - 03.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-04.png",
+     "NHSC Ashbridge week of Jan 11 - 04.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-05.png",
+     "NHSC Ashbridge week of Jan 11 - 05.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-06.png",
+     "NHSC Ashbridge week of Jan 11 - 06.png"
+    ],
+    [
+     "phone-ashbridge-2027-01-11-07.png",
+     "NHSC Ashbridge week of Jan 11 - 07.png"
     ]
    ]
   }
